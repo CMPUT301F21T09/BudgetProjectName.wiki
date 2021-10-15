@@ -1,1 +1,0 @@
-These pages contain the proposed agendas and notes from each meeting with the client
