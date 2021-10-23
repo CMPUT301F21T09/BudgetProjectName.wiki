@@ -28,7 +28,7 @@ When a user presses on the add button in the bottom navigation, they may create 
 
 ## View Habit Details Screen
 When a user presses on a habit item, they will be able to see this screen. Here, all of the details of the habit item can be seen such as the habit frequency, the habit description, and past habit events. Users can also delete/edit their habit details.
-# ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/ViewHabitEventScreen.png)
+# ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/ViewHabitScreen.png)
 
 ## Edit Habit Screen
 When a user presses on the edit button for a habit from the habit details screen, they will be able to edit the habit. The user may change the habit name, the description, the dates of the week on which the habit occurs, and the start date.
