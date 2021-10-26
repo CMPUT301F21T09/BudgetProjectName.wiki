@@ -21,6 +21,34 @@ Ex:`XKey<Type> key = new XMasterKey<>();`
 
 Depending on the type of key takes care of keeping track of the given state.  In order to update the state of the key `key.update(newState);` must be called with the new state.  The key then (key implementation dependent) manages whether or not to change the state and therefore notify listeners.
 
+A key's state always initializes as a null pointer, so if you need to set an initial state it is wise to immediately after key creation set the key state;
+
 ### Requesting a key's state
 
-To request a key's state a request is required to be made to the key by calling `key.request();`.  From this the given key will return 
+To request a key's state a request is required to be made to the key by calling `req = key.request();`.  From this the given key will return a `XRequest` object.  This object provides access to the key's state through the method `req.getState()`.  As well a callback function can be registered using `req.onFulfill(callback)`.  Whenever the key's state changes the callback function will be called.  Only one callback can be registered per request, to replace the function callback the request must be closed using `req.cancel()` and a new request must be made.  Requests must be cancelled when they are no longer needed to avoid memory leaks.
+
+### Choosing a state for a key
+
+A key's state should be an IMMUTABLE OBJECT.  The purpose is so that ANY CHANGES TO SHARED STATE MUST NOTIFY THE LISTENERS.  Therefore a component that has access to shared state should not be able to mutate the given state without going through the key.  Mutable states (such as Collections) can be given to keys, but an immutable copy should be given to the component for them to reference.  Although the key system does not have a good way of handling mutable states (currently), this is planned to be improved soon.
+
+Furthermore keys (currently) do not have methods to ensure data validity.  The reason for this is a key should be altered through the use of a controller or a store that performs these checks.  A key is simply meant just to ensure that changes to state are easily shared.  The reason why validity checks are not provided is because if a validity check cannot be satisfied by a provided state that is defined by a more trustworthy source (say data from a database) then the controller or store should be the one to catch and handle such a given case instead of just failing and having to determine why after the fact.
+
+Finally, Controllers/Stores should not only handle their own validity checks before updating a key's state, but they also should handle listening to backend changes in data and updating a given key appropriately.
+
+## Design Rationale
+
+The idea behind keys was:
+- Remove boilerplate code for listening and updating components that depend on state
+- Provide a consistent API
+- Lightweight for fast implementation, extension, and versatility in where it can be used
+- Reliable (State shouldn't be allowed to change without dependents knowing)
+
+## Currently Implemented Key Types
+
+- **XMasterKey**: A key for keeping track of immutable object states.  Notifies listener on state change if the new state is not the same as the old state (as determined by `currentState.equals(proposedState)`)
+- **XTransformKey**: A key for performing changes (such as sorting a collection) on the state provided from a parent key
+
+## Planned Improvements
+- Make it so that a default key state can be provided
+- Add lazy transform keys (do not compute transformed state unless state is requested)
+- Abstract base key implementations further away from defined and usable keys (such as caching capabilities and lazy computing for transforms) to make it easier to design custom key types and have more versatile "standard" key types.
