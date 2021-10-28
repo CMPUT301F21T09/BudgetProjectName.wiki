@@ -11,7 +11,7 @@ This is the first screen that users see when they log in. It lists all the habit
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/DailyHabitScreen.png)
 
 ## New Habit Event Screen
-When a habit is completed, this new habit event screen is shown. It allows users to add an optional comment, add an optional image, add an optional location, and log the day.
+When a habit is completed, this new habit event screen is shown. It allows users to add an optional comment, add an optional image, and add an optional location.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/NewHabitEventScreen.png)
 
 ## View Habit Event Details
@@ -19,7 +19,7 @@ When a user presses on a past habit event on the previous screen, they see this 
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/ViewHabitEventScreen.png)
 
 ## Edit Habit Event Screen
-When a user presses on the edit button for a habit event, they see this screen where they may edit the details of the habit event such as the location, the description, the date of the event, and the image. The user can confirm the action with the check mark in the top right corner.
+When a user presses on the edit button for a habit event, they see this screen where they may edit the details of the habit event such as the location, the description, and the image. The user can confirm the action with the check mark in the top right corner.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/EditHabitEventScreen.png)
 
 ## Add New Habit Screen
@@ -35,15 +35,11 @@ When a user presses on the edit button for a habit from the habit details screen
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/EditHabitScreen.png)
 
 ## Profile screen
-When a user presses on the profile button in the bottom navigation, it shows them their own profile. This profile shows the number of people that you follow, the number of people that follow you, and your habits and how well you are following them over time. There is also a logout button on the top right corner that allows you to logout of your account.
+When a user presses on the profile button in the bottom navigation, it shows them their own profile. The profile shows your habits and how well you are following them over time. There is also a logout button on the top right corner that allows you to logout of your account.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/ProfileScreen.png)
 
-## Followers Screen
-When a user clicks on their followers count, they see a list of all their followers. If a user presses on a follower, it will show the follower's profile. If you click on the requests button, it will show all follower requests
-# ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/FollowersScreen.png)
-
 ## User Following Screen
-When a user clicks on their following count, they see a list of all the users they are following
+When a user clicks on the friend tab, they see a list of all the people they follow. If a user presses on a person, it will show the person's profile. If a user clicks on the requests button, it will show all follower requests.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/UserFollowingScreen.png)
 
 ## User Follower Request Screen
@@ -51,11 +47,11 @@ When a user clicks on the request button, they see all follow requests they have
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/UserFollowRequestScreen.png)
 
 ## Search Screen
-On the bottom navigation, you can navigate to the search screen. On this screen, users can search up other user's profile. Once the desired user is found, if the user is pressed, they may see the user's profile and see how they are following their habits over time
+On the bottom navigation, you can navigate to the search screen. On this screen, users can search up other user's profile. Once the desired user is found, if the user is pressed, they may see the user's profile and see how they are following their habits over time.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/SearchScreen.png)
 
 ## Another User's Profile (Following)
-When viewing another user's profile who you are following, you may unfollow by pressing the unfollow button on their profile. You may also click on any habit they have on their profile to view their habit details. From there, you are also able to view their past habit events as well.
+When viewing another user's profile who you are following, you can see their habits. You may also click on any habit they have on their profile to view their habit details. From there, you are also able to view their past habit events as well.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/OtherUserProfileFollowingScreen.png)
 
 ## Another User's Profile (Not Following)
