@@ -31,7 +31,7 @@ Used to view a habit event
 
 Used to view the logged in user's habits for the day
 
-### CurrentUserProfileActivity
+### CurrentUserProfileFragment
 
 Used to view the current user's profile
 
