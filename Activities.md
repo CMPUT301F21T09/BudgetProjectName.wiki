@@ -27,7 +27,7 @@ Used to view a habit
 
 Used to view a habit event
 
-### DailyHabitActivity
+### DailyHabitFragment
 
 Used to view the logged in user's habits for the day
 
