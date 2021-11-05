@@ -23,7 +23,7 @@ When a user presses on the edit button for a habit event, they see this screen w
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/EditHabitEventScreen.png)
 
 ## Add New Habit Screen
-When a user presses on the add button in the bottom navigation, they may create a new habit. The habit can have a name, a frequency, a description, and a start date. Once the user presses on the confirm button, a new habit is created.
+When a user presses on the add button in the bottom navigation, they may create a new habit. The habit can have a name, a frequency, a description, and a start date. The user can also choose if the habit is private (i.e. not visible to the user's followers). Once the user presses on the confirm button, a new habit is created.
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/NewHabitScreen.png)
 
 ## View Habit Details Screen
@@ -31,7 +31,7 @@ When a user presses on a habit item, they will be able to see this screen. Here,
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/ViewHabitScreen.png)
 
 ## Edit Habit Screen
-When a user presses on the edit button for a habit from the habit details screen, they will be able to edit the habit. The user may change the habit name, the description, the dates of the week on which the habit occurs, and the start date.
+When a user presses on the edit button for a habit from the habit details screen, they will be able to edit the habit. The user may change the habit name, the description, the dates of the week on which the habit occurs, and the start date. The user can also choose if the habit is private (i.e. not visible to the user's followers).
 # ![](https://github.com/CMPUT301F21T09/BudgetProjectName/blob/main/doc/uimock/frames/EditHabitScreen.png)
 
 ## Profile screen
