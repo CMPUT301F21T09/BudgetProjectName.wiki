@@ -34,7 +34,7 @@ This means either:
 1. Navigate to a page where the bottom nav bar is visible (such as the main page or profile page)
 2. Click the add button on the bottom nav bar (middle of nav bar)
 3. Fill in form (fill in weekly schedule by pressing the icon buttons under "choose dates")
-4. Specify is you want the habit to be private or public by toggling the private switch
+4. Specify if you want the habit to be private or public by toggling the private switch
 5. Press checkmark in top right to create
 
 ### View Habit Details
