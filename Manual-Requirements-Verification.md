@@ -9,9 +9,9 @@ This means either:
 
 ### Registering User
 1. Open app
-2. Click Sign Up
+2. Click "Sign Up"
 3. Fill in form
-4. Press Create
+4. Press "Create"
 5. App will take you to the main screen
 
 ### Logging Out
@@ -23,27 +23,38 @@ This means either:
 1. Open app if not logged in prior or log out
 2. Fill in form with active user account
 3. Pres sign in
-4. App will take you the main screen
+4. App will take you to the main screen
 
 ### View all habits
 1. From the main screen click the profile icon (bottom right icon)
-2. All habits can be viewed from here
-3. All habits can currently be viewed from the home screen (bottom left icon of a house) as well (this will change)
+2. All habits can be viewed in a scrolling list on your profile
 
 ### Create new habit
-1. Navigate to a page with the bottom nav bar (Such as main or profile page)
-2. Click the add button on the bottom nav bar (bottom middle)
+1. Navigate to a page where the bottom nav bar is visible (such as the main page or profile page)
+2. Click the add button on the bottom nav bar (middle of nav bar)
 3. Fill in form (fill in weekly schedule by pressing the icon buttons under "choose dates")
-4. Press checkmark in top right to submit
+4. Specify is you want the habit to be private or public by toggling the private switch
+5. Press checkmark in top right to create
 
 ### View Habit Details
 1. In profile page or home page click on a habit
-2. App will take you to a page with the habit details
+2. App will take you to a page with the habit details and list of habit events
 
 ### Edit Habit Details
-1. From view habit detail page press edit
+1. From view habit detail page press edit (below top right corner)
 2. Edit form
 3. Press checkmark in top right to submit
+
+## Delete Habit
+1. From view habit detail page press delete (top right corner, trash can symbol)
+
+### Create Habit Event
+1. From the home page click on the checkmark icon for a habit
+2. App will open a form for creating a habit event
+3. Fill in form
+4. Switch location on and add an image if desired
+5. Submit by pressing checkmark in top right of form
+6. Streak counter will go up if you have been following the habit schedule
 
 ### View Habit Event Details
 1. From view habit detail page press on a habit event
@@ -58,8 +69,18 @@ This means either:
 ### Delete Habit Event
 1. From view habit event page press on delete button at bottom
 
-### Create Habit Event
-1. From the home page click on the checkmark icon for a habit
-2. App will open a form for creating a habit event
-3. Fill in form
-4. Submit by pressing checkmark in top right of form
+### Following Users
+1. Select the "Search" tab (2nd from left icon on the bottom nav bar)
+2. Enter in a user to search for (ex. bkong)
+3. Click on the user
+4. Press the "Follow" button to request to follow them
+
+### Viewing Your Followers
+1. Select the "Social" tab (2nd from right icon on the bottom nav bar)
+2. Click on a user you follow to view their public habits
+3. Click on any of their habits to see their habit details and habit events
+
+### Accepting Follow Requests
+1. Select the "Social" tab (2nd from right icon on the bottom nav bar)
+2. Click on the "Requests" button
+3. Accept any follow requests you want to accept
