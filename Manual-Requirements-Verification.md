@@ -7,6 +7,9 @@ This means either:
  - A physical device
  - An Android Virtual Device (AVD or Emulator) that has the Google Play Services APIs installed (most Pixel emulator setups do not have these included by default)
 
+## Intent Testing Note
+Intent tests require you to be signed into an account with a habit scheduled to be completed each day to work.
+
 ## App Walkthrough
 ### Registering User
 1. Open app
