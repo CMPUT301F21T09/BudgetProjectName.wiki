@@ -1,12 +1,13 @@
 ## Purpose
 To outline how to navigate through the app to test functionality relating to the user requirements that are completed
 
-### Required Setup
+## Required Setup
 A device the has Google Play Services installed is required.
 This means either:
  - A physical device
  - An Android Virtual Device (AVD or Emulator) that has the Google Play Services APIs installed (most Pixel emulator setups do not have these included by default)
 
+## App Walkthrough
 ### Registering User
 1. Open app
 2. Click "Sign Up"
