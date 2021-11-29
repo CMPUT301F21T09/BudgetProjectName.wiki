@@ -2,8 +2,9 @@ Documentation for our follow request and following functionality
 
 This is how we have structured our code to handle follow requests and accessing data of users we are following. Each user will have a field called a social map. 
 
- ```  HashMap<String, Integer> socialMap = 
-key(user_id): value(0==incoming_request, 1==following, 2==incoming_request and following)```
+ ```  
+HashMap<String, Integer> socialMap = key(user_id): value(0==incoming_request, 1==following, 2==incoming_request and following)
+```
 
 ![Screen Shot 2021-11-29 at 12 13 22 AM](https://user-images.githubusercontent.com/37930535/143824006-fb380ef6-b40f-4438-8b56-da1966c695b3.png)
 
