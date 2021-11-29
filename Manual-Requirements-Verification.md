@@ -76,7 +76,7 @@ This means either:
 3. Click on the user
 4. Press the "Follow" button to request to follow them
 
-### Viewing Your Followers
+### Viewing Users You Follow
 1. Select the "Social" tab (2nd from right icon on the bottom nav bar)
 2. Click on a user you follow to view their public habits
 3. Click on any of their habits to see their habit details and habit events
