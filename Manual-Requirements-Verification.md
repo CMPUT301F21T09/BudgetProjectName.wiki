@@ -45,7 +45,7 @@ This means either:
 2. Edit form
 3. Press checkmark in top right to submit
 
-## Delete Habit
+### Delete Habit
 1. From view habit detail page press delete (top right corner, trash can symbol)
 
 ### Create Habit Event
